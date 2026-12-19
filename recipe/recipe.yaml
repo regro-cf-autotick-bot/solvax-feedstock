@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.43.0"
+  version: "0.44.0"
   python_min: "3.10"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/solvax/solvax-${{ version }}.tar.gz
-  sha256: 577fa7a01177919b1145393aab66d6af1f16c34998f7effed0cf022c34cb1898
+  sha256: 23393201213789648b26280ab57de06cf26919e98a82e64390f20c6f8395d1ca
 
 build:
   number: 0
